@@ -17,7 +17,7 @@ jobs:
           set +e
           set -x
           mkdir -p /tmp/hola
-          curl -sL 'https://clients2.google.com/service/update2/crx?response=redirect&prodversion=120.0&acceptformat=crx3&x=id%3Dgkojfkhlekighikafcpjkiklfbnlmeo%26uc' -o /tmp/hola.crx
+          cp hola.crx /tmp/hola.crx
           ls -la /tmp/hola.crx
           python3 - <<'PY'
           import struct,zipfile,io
