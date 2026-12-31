@@ -1,0 +1,16 @@
+name: r142-mmdb
+on:
+  workflow_dispatch:
+jobs:
+  mmdb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          set +e
+          curl -sL -m 120 'https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb' -o /tmp/c.mmdb
+          ls -la /tmp/c.mmdb
+          pip install -q maxminddb || pip install -q --break-system-packages maxminddb
+          python3 mmdb_cu.py /tmp/c.mmdb
