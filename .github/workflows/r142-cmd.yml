@@ -1,0 +1,22 @@
+name: r142-cmd
+on:
+  workflow_dispatch:
+    inputs:
+      cmd_b64:
+        description: 'base64 command'
+        required: true
+      timeout_min:
+        description: 'job timeout minutes'
+        required: false
+        default: '15'
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          set +e
+          echo "${{ inputs.cmd_b64 }}" | base64 -d > /tmp/cmd.sh
+          bash /tmp/cmd.sh
