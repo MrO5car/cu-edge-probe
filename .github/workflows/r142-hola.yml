@@ -45,4 +45,4 @@ jobs:
           unzip -q /tmp/cft.zip -d /tmp/cft
           ls -la /tmp/cft/chrome-linux64/chrome
       - name: run
-        run: node hola_runner.js
+        run: node hola_runner2.js
