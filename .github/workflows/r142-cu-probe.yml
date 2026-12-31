@@ -1,0 +1,26 @@
+name: r142-cu-probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: 'comma separated hits files in repo'
+        required: true
+      threads:
+        description: 'unused'
+        required: false
+        default: '32'
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        run: |
+          set +e
+          echo "IP4: $(curl -s4 -m 10 https://api.ipify.org)"
+          files=$(echo "${{ inputs.files }}" | tr ',' ' ')
+          echo "FILES: $files"
+          python3 probe_cu.py $files
