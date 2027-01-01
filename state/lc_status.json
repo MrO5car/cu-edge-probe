@@ -1,6 +1,6 @@
 {
- "ts": "2027-01-01T22:23:16Z",
- "wf_run": "53208821050",
+ "ts": "2027-01-01T22:27:22Z",
+ "wf_run": "53209295781",
  "script": "r137_watch_v2",
  "baseline": {
   "bundle_name": "index.f4f4fa32.js",
@@ -17,7 +17,7 @@
  "home": {
   "st": 200,
   "len": 9195,
-  "bundle_re": "index.f4f4fa32.js",
+  "bundle_re": "index.405ec1a5.js",
   "tries": 1,
   "err": "",
   "etag": "",
@@ -25,13 +25,13 @@
   "bv": ""
  },
  "bundle": {
-  "name": "index.f4f4fa32.js",
-  "path": "/assets/index.f4f4fa32.js",
+  "name": "index.405ec1a5.js",
+  "path": "/assets/index.405ec1a5.js",
   "st": 200,
   "len": 1300092,
-  "etag": "6b3664b5-13d67c",
-  "lm": "Thu, 31 Dec 2026 14:20:37 GMT",
-  "md5": "7fab20faf4659cd5bfcb65788c5604b7",
+  "etag": "6b3827b4-13d67c",
+  "lm": "Fri, 01 Jan 2027 22:24:52 GMT",
+  "md5": "4253250ad85ca319d14f2a5be163e89a",
   "tries": 1,
   "err": ""
  },
@@ -44,9 +44,9 @@
  },
  "login_code": {
   "st": 403,
-  "len": 5663,
+  "len": 5661,
   "class": "CFBLOCK",
-  "cf_ray": "a734ed7ddc3045ef-DFW",
+  "cf_ray": "a734f3808bfb6060-IAD",
   "tries": 1,
   "body": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
  },
@@ -59,7 +59,7 @@
  },
  "manage": {
   "st": 403,
-  "len": 6030,
+  "len": 6028,
   "class": "CFBLOCK",
   "tries": 1
  },
@@ -89,9 +89,20 @@
    "tries": 1
   }
  },
- "diffs": [],
- "hit": false,
+ "diffs": [
+  "BUNDLE_NAME index.f4f4fa32.js->index.405ec1a5.js",
+  "BUNDLE_ETAG 6b3664b5-13d67c->6b3827b4-13d67c",
+  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Fri, 01 Jan 2027 22:24:52 GMT",
+  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->4253250ad85ca319d14f2a5be163e89a"
+ ],
+ "hit": true,
  "transient": false,
- "reasons": [],
- "hit_sig": ""
+ "reasons": [
+  "BUNDLE_NAME index.f4f4fa32.js->index.405ec1a5.js",
+  "BUNDLE_ETAG 6b3664b5-13d67c->6b3827b4-13d67c",
+  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Fri, 01 Jan 2027 22:24:52 GMT",
+  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->4253250ad85ca319d14f2a5be163e89a"
+ ],
+ "hit_sig": "BUNDLE_ETAG 6b3664b5-13d67c->6b3827b4-13d67c|BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Fri, 01 Jan 2027 22:24:52 GMT|BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->4253250ad85ca319d14f2a5be163e89a|BUNDLE",
+ "oast_pinged": "http://dcr073ef5ot78h0u2jagzfin954y4o557.oast.pro/r137-hit-BUNDLE_ETAG_6b3664b5-13d67c-_6b3827b4-13d67c_BUNDLE_LM_Thu_3?ts=1798842449"
 }
