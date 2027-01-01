@@ -1,0 +1,16 @@
+name: r160-probe
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'tag'
+        required: false
+        default: 'r160'
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        run: python3 r160_rate_probe.py
