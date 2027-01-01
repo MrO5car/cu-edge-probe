@@ -1,0 +1,57 @@
+name: r156-hola
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'tag'
+        required: false
+        default: 'r156'
+      countries:
+        description: 'countries csv'
+        required: false
+        default: 'es,mx,co,ar,us,cl,pe'
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: prep
+
+        run: |
+          set +e
+          set -x
+          mkdir -p /tmp/hola
+          cp hola.crx /tmp/hola.crx
+          ls -la /tmp/hola.crx
+          python3 - <<'PY'
+          import struct,zipfile,io
+          d=open('/tmp/hola.crx','rb').read()
+          if d[:4]==b'Cr24':
+              ver=struct.unpack('<I',d[4:8])[0]
+              if ver==3:
+                  hs=struct.unpack('<I',d[8:12])[0]; off=12+hs
+              else:
+                  pk=struct.unpack('<I',d[8:12])[0]; sk=struct.unpack('<I',d[12:16])[0]; off=16+pk+sk
+              d=d[off:]
+          open('/tmp/hola.zip','wb').write(d)
+          zipfile.ZipFile(io.BytesIO(d)).extractall('/tmp/hola_ext')
+          PY
+          ls /tmp/hola_ext | head
+          python3 - <<'PY'
+          p='/tmp/hola_ext/js/bg.bg.bundle.js'
+          s=open(p).read()
+          s2=s.replace('exclude_countries:["cu",','exclude_countries:[')
+          print('PATCHED', s!=s2)
+          open(p,'w').write(s2)
+          PY
+          npm i playwright-core --prefix /tmp/pw >/dev/null 2>&1
+          curl -sL 'https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chrome-linux64.zip' -o /tmp/cft.zip
+          unzip -q /tmp/cft.zip -d /tmp/cft
+          ls -la /tmp/cft/chrome-linux64/chrome
+      - name: ports
+        run: bash r156_ports.sh runner
+      - name: hola
+        env:
+          R156_COUNTRIES: ${{ inputs.countries }}
+        run: node r156_hola.js
