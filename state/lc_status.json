@@ -1,6 +1,7 @@
 {
- "ts": "2027-01-01T07:04:26Z",
- "wf_run": "53104424465",
+ "ts": "2027-01-01T07:17:03Z",
+ "wf_run": "53105768571",
+ "script": "r137_watch_v2",
  "baseline": {
   "bundle_name": "index.f4f4fa32.js",
   "bundle_etag": "6b3664b5-13d67c",
@@ -17,6 +18,8 @@
   "st": 200,
   "len": 9195,
   "bundle_re": "index.f4f4fa32.js",
+  "tries": 1,
+  "err": "",
   "etag": "",
   "lm": "",
   "bv": ""
@@ -28,56 +31,67 @@
   "len": 1300092,
   "etag": "6b3664b5-13d67c",
   "lm": "Thu, 31 Dec 2026 14:20:37 GMT",
-  "md5": "7fab20faf4659cd5bfcb65788c5604b7"
+  "md5": "7fab20faf4659cd5bfcb65788c5604b7",
+  "tries": 1,
+  "err": ""
  },
  "init": {
   "st": 200,
   "len": 68,
   "bv": "3",
-  "sid_len": 32
+  "sid_len": 32,
+  "tries": 1
  },
  "login_code": {
   "st": 403,
-  "len": 5664,
+  "len": 5662,
   "class": "CFBLOCK",
-  "cf_ray": "a72fab8dfa6d062e-IAD",
+  "cf_ray": "a72fbe04fcf29c3d-IAD",
+  "tries": 1,
   "body": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
  },
  "pct2fmanage": {
   "st": 404,
   "len": 2981,
   "class": "APP",
+  "tries": 1,
   "body": "<!DOCTYPE html> <html lang=\"es\"> <head> \t<title>404 Page Not Found</title> \t<met"
  },
  "manage": {
   "st": 403,
-  "len": 6031,
-  "class": "CFBLOCK"
+  "len": 6029,
+  "class": "CFBLOCK",
+  "tries": 1
  },
  "mirrors": {
   "mamirriqui.online": {
    "st": 200,
    "len": 68,
-   "bv": "3"
+   "bv": "3",
+   "tries": 1
   },
   "mamirriqui.store": {
    "st": 200,
    "len": 68,
-   "bv": "3"
+   "bv": "3",
+   "tries": 1
   },
   "papirriqui.online": {
    "st": 200,
    "len": 68,
-   "bv": "3"
+   "bv": "3",
+   "tries": 1
   },
   "papirriqui.store": {
    "st": 200,
    "len": 68,
-   "bv": "3"
+   "bv": "3",
+   "tries": 1
   }
  },
  "diffs": [],
  "hit": false,
+ "transient": false,
  "reasons": [],
  "hit_sig": ""
 }
