@@ -1,6 +1,6 @@
 {
- "ts": "2027-01-01T06:28:20Z",
- "wf_run": "53100647860",
+ "ts": "2027-01-01T06:39:21Z",
+ "wf_run": "53101824341",
  "baseline": {
   "bundle_name": "index.f4f4fa32.js",
   "bundle_etag": "6b3664b5-13d67c",
@@ -14,21 +14,17 @@
   "manage_class": "CFBLOCK"
  },
  "home": {
-  "st": 200,
-  "len": 9195,
-  "bundle_re": "index.f4f4fa32.js",
+  "st": "ERR",
+  "len": 0,
+  "bundle_re": "",
   "etag": "",
   "lm": "",
   "bv": ""
  },
  "bundle": {
-  "name": "index.f4f4fa32.js",
-  "path": "/assets/index.f4f4fa32.js",
-  "st": 200,
-  "len": 1300092,
-  "etag": "6b3664b5-13d67c",
-  "lm": "Thu, 31 Dec 2026 14:20:37 GMT",
-  "md5": "7fab20faf4659cd5bfcb65788c5604b7"
+  "name": "",
+  "path": "",
+  "st": null
  },
  "init": {
   "st": 200,
@@ -38,9 +34,9 @@
  },
  "login_code": {
   "st": 403,
-  "len": 5661,
+  "len": 5663,
   "class": "CFBLOCK",
-  "cf_ray": "a72f76ac0cb77000-IAD",
+  "cf_ray": "a72f8784b8a9391b-IAD",
   "body": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
  },
  "pct2fmanage": {
@@ -51,7 +47,7 @@
  },
  "manage": {
   "st": 403,
-  "len": 6028,
+  "len": 6030,
   "class": "CFBLOCK"
  },
  "mirrors": {
@@ -76,8 +72,21 @@
    "bv": "3"
   }
  },
- "diffs": [],
- "hit": false,
- "reasons": [],
- "hit_sig": ""
+ "diffs": [
+  "HOME_ST ERR",
+  "BUNDLE_NAME index.f4f4fa32.js->NONE",
+  "BUNDLE_ETAG 6b3664b5-13d67c->",
+  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->",
+  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->"
+ ],
+ "hit": true,
+ "reasons": [
+  "HOME_ST ERR",
+  "BUNDLE_NAME index.f4f4fa32.js->NONE",
+  "BUNDLE_ETAG 6b3664b5-13d67c->",
+  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->",
+  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->"
+ ],
+ "hit_sig": "BUNDLE_ETAG 6b3664b5-13d67c->|BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->|BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->|BUNDLE_NAME index.f4f4fa32.js->NONE|HOME_ST ERR",
+ "oast_pinged": "http://dcr073ef5ot78h0u2jagzfin954y4o557.oast.pro/r137-hit-BUNDLE_ETAG_6b3664b5-13d67c-_BUNDLE_LM_Thu_31_Dec_2026_14_20?ts=1798785597"
 }
