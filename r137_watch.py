@@ -156,8 +156,6 @@ def main():
 
     # diffs vs baseline (home/bundle comparisons only when fetched OK)
     if not home_failed:
-        if out['home']['st'] != BASELINE['home_st']:
-            reasons.append(('HOME_ST %s' % out['home']['st'], False))
         if bname != BASELINE['bundle_name']:
             reasons.append(('BUNDLE_NAME %s->%s' % (BASELINE['bundle_name'], bname or 'NONE'), not bool(bname)))
         if bundle_err:
