@@ -1,0 +1,44 @@
+name: r160-batch
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'tag'
+        required: false
+        default: 'r160'
+      candfile:
+        description: 'candidate json in repo'
+        required: true
+        default: 'queue_v2.json'
+      start:
+        description: 'start'
+        required: false
+        default: '0'
+      count:
+        description: 'count'
+        required: false
+        default: '450'
+      workers:
+        description: 'workers'
+        required: false
+        default: '4'
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: prep
+        run: |
+          pip install -q pillow 2>&1 | tail -2
+          chmod +x plogin
+          ls -la plogin fasttry.py capsolve.py capflow.py
+      - name: batch
+        env:
+          PLOGIN: ${{ github.workspace }}/plogin
+        run: |
+          python3 fasttry.py batch ${{ inputs.candfile }} out_${{ inputs.tag }}.jsonl ${{ inputs.start }} ${{ inputs.count }} ${{ inputs.workers }} || true
+          echo "R160R BEGIN ${{ inputs.tag }}"
+          if [ -f out_${{ inputs.tag }}.jsonl ]; then sed 's/^/R160R /' out_${{ inputs.tag }}.jsonl; fi
+          if [ -f out_${{ inputs.tag }}.jsonl.success.json ]; then echo "R160R_SUCCESS_BEGIN"; cat out_${{ inputs.tag }}.jsonl.success.json; echo; echo "R160R_SUCCESS_END"; fi
+          echo "R160R DONE ${{ inputs.tag }}"
