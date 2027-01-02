@@ -1,6 +1,6 @@
 {
- "ts": "2027-01-01T23:56:28Z",
- "wf_run": "53219454037",
+ "ts": "2027-01-02T04:58:16Z",
+ "wf_run": "53251110896",
  "script": "r137_watch_v2",
  "baseline": {
   "bundle_name": "index.f4f4fa32.js",
@@ -17,7 +17,7 @@
  "home": {
   "st": 200,
   "len": 9195,
-  "bundle_re": "index.405ec1a5.js",
+  "bundle_re": "index.3e5f85ab.js",
   "tries": 1,
   "err": "",
   "etag": "",
@@ -25,13 +25,13 @@
   "bv": ""
  },
  "bundle": {
-  "name": "index.405ec1a5.js",
-  "path": "/assets/index.405ec1a5.js",
+  "name": "index.3e5f85ab.js",
+  "path": "/assets/index.3e5f85ab.js",
   "st": 200,
-  "len": 1300092,
-  "etag": "6b382fb5-13d67c",
-  "lm": "Fri, 01 Jan 2027 22:59:01 GMT",
-  "md5": "4253250ad85ca319d14f2a5be163e89a",
+  "len": 1298263,
+  "etag": "6b384c8b-13cf57",
+  "lm": "Sat, 02 Jan 2027 01:02:03 GMT",
+  "md5": "47cb201d88c9af5ebec19985942498eb",
   "tries": 1,
   "err": ""
  },
@@ -43,12 +43,12 @@
   "tries": 1
  },
  "login_code": {
-  "st": 403,
-  "len": 5661,
-  "class": "CFBLOCK",
-  "cf_ray": "a735760c7e18d7a4-LAX",
+  "st": 400,
+  "len": 129,
+  "class": "APP",
+  "cf_ray": "a737301df9e1a35a-SEA",
   "tries": 1,
-  "body": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+  "body": "{\"type\":\"ERROR\",\"code\":\"VALIDATION_ERROR\",\"text\":\"Ha insertado alg\\u00fan valor incorrecto, por favor revise y arregle el error\"}"
  },
  "pct2fmanage": {
   "st": 404,
@@ -59,7 +59,7 @@
  },
  "manage": {
   "st": 403,
-  "len": 6028,
+  "len": 6031,
   "class": "CFBLOCK",
   "tries": 1
  },
@@ -90,19 +90,21 @@
   }
  },
  "diffs": [
-  "BUNDLE_NAME index.f4f4fa32.js->index.405ec1a5.js",
-  "BUNDLE_ETAG 6b3664b5-13d67c->6b382fb5-13d67c",
-  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Fri, 01 Jan 2027 22:59:01 GMT",
-  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->4253250ad85ca319d14f2a5be163e89a"
+  "BUNDLE_NAME index.f4f4fa32.js->index.3e5f85ab.js",
+  "BUNDLE_ETAG 6b3664b5-13d67c->6b384c8b-13cf57",
+  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Sat, 02 Jan 2027 01:02:03 GMT",
+  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->47cb201d88c9af5ebec19985942498eb",
+  "LOGIN_CODE_APP st=400 class=APP"
  ],
  "hit": true,
  "transient": false,
  "reasons": [
-  "BUNDLE_NAME index.f4f4fa32.js->index.405ec1a5.js",
-  "BUNDLE_ETAG 6b3664b5-13d67c->6b382fb5-13d67c",
-  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Fri, 01 Jan 2027 22:59:01 GMT",
-  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->4253250ad85ca319d14f2a5be163e89a"
+  "BUNDLE_NAME index.f4f4fa32.js->index.3e5f85ab.js",
+  "BUNDLE_ETAG 6b3664b5-13d67c->6b384c8b-13cf57",
+  "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Sat, 02 Jan 2027 01:02:03 GMT",
+  "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->47cb201d88c9af5ebec19985942498eb",
+  "LOGIN_CODE_APP st=400 class=APP"
  ],
- "hit_sig": "BUNDLE_ETAG 6b3664b5-13d67c->6b382fb5-13d67c|BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Fri, 01 Jan 2027 22:59:01 GMT|BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->4253250ad85ca319d14f2a5be163e89a|BUNDLE",
- "oast_pinged": "http://dcr073ef5ot78h0u2jagzfin954y4o557.oast.pro/r137-hit-BUNDLE_ETAG_6b3664b5-13d67c-_6b382fb5-13d67c_BUNDLE_LM_Thu_3?ts=1798847797"
+ "hit_sig": "BUNDLE_ETAG 6b3664b5-13d67c->6b384c8b-13cf57|BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Sat, 02 Jan 2027 01:02:03 GMT|BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->47cb201d88c9af5ebec19985942498eb|BUNDLE",
+ "oast_pinged": "http://dcr073ef5ot78h0u2jagzfin954y4o557.oast.pro/r137-hit-BUNDLE_ETAG_6b3664b5-13d67c-_6b384c8b-13cf57_BUNDLE_LM_Thu_3?ts=1798865905"
 }
