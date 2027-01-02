@@ -1,6 +1,6 @@
 {
- "ts": "2027-01-02T04:58:16Z",
- "wf_run": "53251110896",
+ "ts": "2027-01-02T11:58:55Z",
+ "wf_run": "53294151321",
  "script": "r137_watch_v2",
  "baseline": {
   "bundle_name": "index.f4f4fa32.js",
@@ -46,20 +46,20 @@
   "st": 400,
   "len": 129,
   "class": "APP",
-  "cf_ray": "a737301df9e1a35a-SEA",
+  "cf_ray": "a739984fbbe6d133-MSP",
   "tries": 1,
   "body": "{\"type\":\"ERROR\",\"code\":\"VALIDATION_ERROR\",\"text\":\"Ha insertado alg\\u00fan valor incorrecto, por favor revise y arregle el error\"}"
  },
  "pct2fmanage": {
-  "st": 404,
-  "len": 2981,
-  "class": "APP",
+  "st": 403,
+  "len": 6029,
+  "class": "CFBLOCK",
   "tries": 1,
-  "body": "<!DOCTYPE html> <html lang=\"es\"> <head> \t<title>404 Page Not Found</title> \t<met"
+  "body": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <!"
  },
  "manage": {
   "st": 403,
-  "len": 6031,
+  "len": 6029,
   "class": "CFBLOCK",
   "tries": 1
  },
@@ -94,7 +94,8 @@
   "BUNDLE_ETAG 6b3664b5-13d67c->6b384c8b-13cf57",
   "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Sat, 02 Jan 2027 01:02:03 GMT",
   "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->47cb201d88c9af5ebec19985942498eb",
-  "LOGIN_CODE_APP st=400 class=APP"
+  "LOGIN_CODE_APP st=400 class=APP",
+  "PCT2FMANAGE_ST 404->403"
  ],
  "hit": true,
  "transient": false,
@@ -103,8 +104,8 @@
   "BUNDLE_ETAG 6b3664b5-13d67c->6b384c8b-13cf57",
   "BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Sat, 02 Jan 2027 01:02:03 GMT",
   "BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->47cb201d88c9af5ebec19985942498eb",
-  "LOGIN_CODE_APP st=400 class=APP"
+  "LOGIN_CODE_APP st=400 class=APP",
+  "PCT2FMANAGE_ST 404->403"
  ],
- "hit_sig": "BUNDLE_ETAG 6b3664b5-13d67c->6b384c8b-13cf57|BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Sat, 02 Jan 2027 01:02:03 GMT|BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->47cb201d88c9af5ebec19985942498eb|BUNDLE",
- "oast_pinged": "http://dcr073ef5ot78h0u2jagzfin954y4o557.oast.pro/r137-hit-BUNDLE_ETAG_6b3664b5-13d67c-_6b384c8b-13cf57_BUNDLE_LM_Thu_3?ts=1798865905"
+ "hit_sig": "BUNDLE_ETAG 6b3664b5-13d67c->6b384c8b-13cf57|BUNDLE_LM Thu, 31 Dec 2026 14:20:37 GMT->Sat, 02 Jan 2027 01:02:03 GMT|BUNDLE_MD5 7fab20faf4659cd5bfcb65788c5604b7->47cb201d88c9af5ebec19985942498eb|BUNDLE"
 }
